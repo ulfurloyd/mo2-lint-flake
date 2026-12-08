@@ -1,0 +1,22 @@
+diff --git a/src/mo2-lint/tui/settings.py b/src/mo2-lint/tui/settings.py
+index a0187c0..92b29ce 100644
+--- a/src/mo2-lint/tui/settings.py
++++ b/src/mo2-lint/tui/settings.py
+@@ -68,7 +68,16 @@ class ManageSettings(Screen):
+         folder_name = self.query_one("#settings-folder-name", Input).value.strip()
+         var.settings.folder_name = folder_name or None
+ 
+-        var.save_settings()
++        try:
++            var.save_settings()
++        except OSError as error:
++            self.notify(
++                f"Could not save settings: {error}. If settings.toml is managed by Nix or "
++                "Home Manager, change it there instead.",
++                severity="error",
++                timeout=10,
++            )
++            return
+         self.app.add_loggers()  # Apply the new log level
+         self.notify("Settings saved")
+ 

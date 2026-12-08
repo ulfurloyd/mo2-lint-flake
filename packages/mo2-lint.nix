@@ -43,6 +43,7 @@ python.pkgs.buildPythonApplication {
     ../patches/protontricks.patch
     ../patches/proton-wrapper-launcher-service.patch
     ../patches/winetricks-heroic-runner.patch
+    ../patches/tui-settings-readonly.patch
   ];
 
   nativeBuildInputs = [
@@ -68,6 +69,8 @@ python.pkgs.buildPythonApplication {
     send2trash
     vdf
     websockets
+    textual
+    tomlkit
   ];
 
   makeWrapperArgs = [
@@ -115,6 +118,8 @@ python.pkgs.buildPythonApplication {
     "vdf"
     "websockets"
     "yaml"
+    "textual"
+    "tomlkit"
   ];
 
   checkPhase = ''
@@ -130,7 +135,8 @@ python.pkgs.buildPythonApplication {
         "certifi": "2026.7.22", "click": "8.4.2", "inquirerpy": "0.3.4",
         "loguru": "0.7.3", "patool": "4.0.5", "psutil": "7.1.3",
         "pyyaml": "6.0.3", "requests": "2.34.2", "send2trash": "2.0.0",
-        "vdf": "3.4", "websockets": "17.0.1",
+        "textual": "8.2.8", "tomlkit": "0.13.3", "vdf": "3.4",
+        "websockets": "17.0.1",
                               }
     for name, minimum in minimums.items():
         have = version(name)
@@ -150,8 +156,6 @@ python.pkgs.buildPythonApplication {
     # tracked hooks, already baked into the handler), its spec file, and tests
     rm -rf $out/lib/mo2-lint/build $out/lib/mo2-lint/tests
     rm -f $out/lib/mo2-lint/*.spec
-    cp -r "$out/lib/mo2-lint/src/steam-proton-wrapper" \
-      "$out/lib/mo2-lint/steam-proton-wrapper"
 
     install -Dm755 \
       ${redirector}/mo2-redirector.exe \

@@ -17,9 +17,9 @@ let
       hash = "sha256-UAvVjHv35YSoQ1rcy9djoLkY1cErCNdP9Q/XmykVRYs=";
     })
     (pkgs.fetchurl {
-      url = "https://files.pythonhosted.org/packages/93/fe/ded0e20de0580257d97dbabb4db7ab4d96ad8ade7d41149e66308057cf52/pyinstaller_hooks_contrib-2026.9-py3-none-any.whl";
-      hash = "sha256-+z5n3WQSJWFyTEitA2asnowW5ji2O/fYXeA78/2/BsM=";
-    })
+      url = "https://files.pythonhosted.org/packages/08/10/4a6d13adaa93d0bbcfea082a78965e970cae7a8bfa82ac1557a1dc8f1cba/pyinstaller_hooks_contrib-2026.10-py3-none-any.whl";
+      hash = "sha256-38PN4gp85skugDAW5m7tS3BQRn4sX4hqN0XYmyWMbW0=";
+      })
     (pkgs.fetchurl {
       url = "https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl";
       hash = "sha256-86IkALzhsMcBaDggrE87FZzTAayrBnxRxlPgaWFgBZc=";
@@ -45,8 +45,8 @@ let
       hash = "sha256-eQBaDZfV3av+7qTPZ2rxHmR+QdgcmncioZMCKszba3w=";
     })
     (pkgs.fetchurl {
-      url = "https://files.pythonhosted.org/packages/0c/29/0348de65b8cc732daa3e33e67806420b2ae89bdce2b04af740289c5c6c8c/loguru-0.7.3-py3-none-any.whl";
-      hash = "sha256-MaM8EMjh4QQiv9QxrrXTUcfPf6Zx48TfAEFiJksoIgw=";
+      url = "https://files.pythonhosted.org/packages/c8/00/9ee7c8da7342b1a5524bca9d036f89e7d1d1e5a6345c9623763eeeac941f/loguru-0.8.0-py3-none-any.whl";
+      hash = "sha256-4PugnW92ui0vS9F1cSKUL1pnDHAumIte+uq5nay6AGk=";
     })
     (pkgs.fetchurl {
       url = "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl";

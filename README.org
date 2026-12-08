@@ -171,6 +171,16 @@ mo2-lint update ~/Games/mo2-lint
 
   Console output is very verbose. Full logs are in =~/.cache/mo2-lint/logs/=.
 
+*** new with 7.1.1
+Bare ~mo2-lint~ invocation launches a TUI. If you use the home-manager module to
+configure =~/.config/mo2-lint/settings.toml=, the settings menu in the TUI can't
+work. Change configuration through your module instead.
+
+If the TUI crashes when you hit =Create New Instance=, run
+~rm ~/.config/mo2-lint/{game_info,resource_info,plugin_info,theme_info}.yml~ to
+clear out stale versions of these files. The next run of the program will recreate them
+automatically.
+
 ** updating
 
 Two different things get "updated":
@@ -256,7 +266,7 @@ Tested: Epic, Subnautica, nixpkgs ~heroic~, Proton 11.0. Not tested: GOG, Flatpa
 | home manager | Tested                              |
 | Steam        | Tested, runtime SteamLinuxRuntime_4 |
 | Proton       | 11.0                                |
-| MO2-LINT     | 7.0.5                               |
+| MO2-LINT     | 7.1.1                               |
 | MO2          | 2.5.2                               |
 | game         | Skyrim SE, Cyberpunk 2077           |
 | browsers     | Helium, Firefox (NXM links)         |
@@ -266,5 +276,5 @@ the Steam code path.
 
 * upstream
 
-This repo packages upstream version 7.0.5 pinned to commit:
-=427a6659c8c6c068ace49fc7d329f8b05cd0d9ed=.
+This repo packages upstream version 7.1.1 pinned to commit:
+=7f6eeb592ceacc0b09f72e29d498359218ba80fc=.
