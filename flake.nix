@@ -17,12 +17,12 @@
       overlays.default =
         final: _prev:
         let
-          version = "7.0.5";
+          version = "7.1.1";
           src = final.fetchFromGitHub {
             owner = "Furglitch";
             repo = "modorganizer2-linux-installer";
-            rev = "427a6659c8c6c068ace49fc7d329f8b05cd0d9ed";
-            hash = "sha256-wFph+55t6aWIDM3axQN604b6pOL1vbtneaPjWabIzKA=";
+            rev = "7f6eeb592ceacc0b09f72e29d498359218ba80fc";
+            hash = "sha256-wzaUrx0HQLQojM4kJVJQDYCOlpURPEoyvETTuiZDtTo=";
           };
           redirector = final.callPackage ./packages/mo2-redirector.nix { inherit src version; };
         in
