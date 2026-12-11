@@ -19,7 +19,7 @@ let
     (pkgs.fetchurl {
       url = "https://files.pythonhosted.org/packages/08/10/4a6d13adaa93d0bbcfea082a78965e970cae7a8bfa82ac1557a1dc8f1cba/pyinstaller_hooks_contrib-2026.10-py3-none-any.whl";
       hash = "sha256-38PN4gp85skugDAW5m7tS3BQRn4sX4hqN0XYmyWMbW0=";
-      })
+    })
     (pkgs.fetchurl {
       url = "https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl";
       hash = "sha256-86IkALzhsMcBaDggrE87FZzTAayrBnxRxlPgaWFgBZc=";
